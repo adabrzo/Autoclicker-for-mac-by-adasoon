@@ -23,8 +23,8 @@ A tiny, lightweight auto clicker for macOS, inspired by TinyTask. It is a native
 ## Build and install
 
 ```bash
-git clone https://github.com/adabrzo/AutoClicker.git
-cd AutoClicker
+git clone https://github.com/adabrzo/Autoclicker-for-mac-by-adasoon.git
+cd Autoclicker-for-mac-by-adasoon
 ./build.sh
 ```
 
@@ -68,4 +68,4 @@ Using auto clickers in online games or services may violate their terms of servi
 
 ## License
 
-[MIT](LICENSE) © 2026 Adasoon
+[MIT](LICENSE) © 2026 adabrzo (Adasoon)
