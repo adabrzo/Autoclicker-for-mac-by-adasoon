@@ -1,0 +1,11 @@
+# Build output
+*.app
+build/
+
+# macOS
+.DS_Store
+
+# Signing artifacts (never commit keys or certificates)
+*.p12
+*.pem
+*.cer
